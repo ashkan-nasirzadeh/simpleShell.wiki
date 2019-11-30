@@ -1,1 +1,8 @@
-Welcome to the simpleShell wiki!
+hello
+
+```javascript
+let first = 'how are you';
+alert('god');
+```
+
+this is test
